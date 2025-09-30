@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM Manipulation Example</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- DOM Structure Example -->
+    <header>
+        <h1 id="main-title">Understanding the DOM</h1>
+        <p class="subtitle">Document Object Model in Action</p>
+    </header>
+
+    <main>
+        <!-- Section 1: Element Selection -->
+        <section class="demo-section">
+            <h2>1. Element Selection Methods</h2>
+            <div class="controls">
+                <button onclick="demonstrateSelectors()">Demonstrate Selectors</button>
+            </div>
+            <div class="example-elements">
+                <p id="unique-paragraph">This paragraph has a unique ID</p>
+                <p class="highlight-text">This paragraph has a class</p>
+                <p class="highlight-text">Another paragraph with the same class</p>
+                <div data-info="custom-attribute">Element with custom attribute</div>
+            </div>
+            <div id="selector-results" class="results"></div>
+        </section>
+
+        <!-- Section 2: Content Manipulation -->
+        <section class="demo-section">
+            <h2>2. Content Manipulation</h2>
+            <div class="controls">
+                <button onclick="changeContent()">Change Text Content</button>
+                <button onclick="changeHTML()">Change HTML Content</button>
+                <button onclick="resetContent()">Reset</button>
+            </div>
+            <div id="content-target" class="target-element">
+                <p>Original content here</p>
+            </div>
+        </section>
+
+        <!-- Section 3: Style Manipulation -->
+        <section class="demo-section">
+            <h2>3. Style Manipulation</h2>
+            <div class="controls">
+                <button onclick="changeStyles()">Change Styles</button>
+                <button onclick="toggleClass()">Toggle CSS Class</button>
+                <button onclick="resetStyles()">Reset Styles</button>
+            </div>
+            <div id="style-target" class="target-element">
+                <p>This element's styles will change!</p>
+            </div>
+        </section>
+
+        <!-- Section 4: Creating and Removing Elements -->
+        <section class="demo-section">
+            <h2>4. Creating & Removing Elements</h2>
+            <div class="controls">
+                <button onclick="createElement()">Create Element</button>
+                <button onclick="removeElement()">Remove Last Element</button>
+                <button onclick="clearContainer()">Clear All</button>
+            </div>
+            <div id="dynamic-container" class="container">
+                <!-- Dynamic elements will be added here -->
+            </div>
+        </section>
+
+        <!-- Section 5: Event Handling -->
+        <section class="demo-section">
+            <h2>5. Event Handling</h2>
+            <div class="controls">
+                <button id="event-button">Click Me!</button>
+                <input type="text" id="text-input" placeholder="Type something...">
+                <div id="hover-area" class="hover-demo">Hover over me!</div>
+            </div>
+            <div id="event-log" class="results">
+                <h4>Event Log:</h4>
+            </div>
+        </section>
+
+        <!-- Section 6: DOM Tree Navigation -->
+        <section class="demo-section">
+            <h2>6. DOM Tree Navigation</h2>
+            <div class="controls">
+                <button onclick="navigateDOM()">Navigate DOM Tree</button>
+            </div>
+            <div id="navigation-demo" class="tree-demo">
+                <div class="parent">
+                    Parent Element
+                    <div class="child">Child 1</div>
+                    <div class="child">Child 2</div>
+                    <div class="child">Child 3</div>
+                </div>
+            </div>
+            <div id="navigation-results" class="results"></div>
+        </section>
+
+        <!-- Section 7: Form Manipulation -->
+        <section class="demo-section">
+            <h2>7. Form Manipulation</h2>
+            <form id="demo-form" class="demo-form">
+                <div class="form-group">
+                    <label for="name-input">Name:</label>
+                    <input type="text" id="name-input" name="name">
+                </div>
+                <div class="form-group">
+                    <label for="email-input">Email:</label>
+                    <input type="email" id="email-input" name="email">
+                </div>
+                <div class="form-group">
+                    <label for="color-select">Favorite Color:</label>
+                    <select id="color-select" name="color">
+                        <option value="">Choose...</option>
+                        <option value="red">Red</option>
+                        <option value="blue">Blue</option>
+                        <option value="green">Green</option>
+                    </select>
+                </div>
+                <div class="controls">
+                    <button type="button" onclick="getFormData()">Get Form Data</button>
+                    <button type="button" onclick="setFormData()">Set Form Data</button>
+                    <button type="reset">Reset Form</button>
+                </div>
+            </form>
+            <div id="form-results" class="results"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>DOM manipulation examples demonstrating key concepts</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
